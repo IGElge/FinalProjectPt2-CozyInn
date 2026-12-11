@@ -20,13 +20,17 @@ class MusicManager:
         self.audio_output.setVolume(0.5)
 
     def play_music(self) -> None:
+"""Plays the music"""
         self.player.play()
 
     def stop_music(self) -> None:
+"""Stops the music"""
         self.player.stop()
 
     def set_volume(self, volume: int) -> None:
+"""Sets the music volume out of 100"""
         self.audio_output.setVolume(volume / 100)
 
     def toggle_mute(self, muted: bool) -> None:
+"""Toggles the mute functionality"""
         self.audio_output.setMuted(muted)
