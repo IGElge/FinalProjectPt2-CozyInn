@@ -7,7 +7,7 @@ from ui.menu_settings_popup import Ui_menuSettings
 
 class MenuSettingsPopup(QWidget):
     """controls the settings accessed from the opening menu"""
-    def __init__(self, music_manager: MusicManager, parent=None) -> None:
+    def __init__(self, parent, music_manager: MusicManager) -> None:
         """Load menu settings interface and connect buttons"""
         super().__init__(parent)
         self.music_manager = music_manager
